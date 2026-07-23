@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "链老生活",
+    "slug": "linkolder-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#020617"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.linkolder.app" },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#020617" },
+      "package": "com.linkolder.app"
+    }
+  }
+}
